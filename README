@@ -1,0 +1,231 @@
+ILM VFX Supervisor Knowledge Map Project
+1. What this project is
+
+This project is an attempt to build a general-purpose knowledge map for the path toward becoming a high-level VFX Supervisor in the ILM class of production.
+
+This is not a school curriculum.
+This is not a software tutorial list.
+This is not a job-hunting checklist.
+This is not a dependency graph yet.
+
+It is a structural map.
+
+Its purpose is to answer a harder question:
+
+What must exist, as knowledge and skill, inside a person who can actually function at the level of a major VFX Supervisor?
+
+The goal is not to produce a comforting answer.
+The goal is to produce a debatable one.
+
+2. Why this project exists
+
+VFX education is fragmented.
+
+Public school curricula usually separate by software, department, or project type:
+
+compositing
+FX
+lighting
+animation
+modeling
+on-set
+production
+
+That is useful, but insufficient.
+
+A real VFX Supervisor is not merely the sum of departmental techniques.
+At high level, the role includes:
+
+image judgment
+technical judgment
+interdepartmental translation
+production tradeoff awareness
+review logic
+failure prediction
+communication with directors, producers, and teams
+on-set decisions that prevent downstream collapse
+
+Most publicly visible training systems do not fully map this structure.
+
+So this project starts from a controversial but useful assumption:
+
+Current VFX education often teaches tools, but only partially teaches responsibility structure.
+
+That assumption should be challenged, debated, and revised.
+That is part of the point.
+
+3. Why the description must remain debatable
+
+This project should not pretend neutrality too early.
+
+If the description is too safe, it becomes useless.
+If it is too rigid, it becomes false.
+
+So the project must remain open to argument on questions such as:
+
+Is a VFX Supervisor primarily a visual judge, a manager, or a systems thinker?
+How much software depth is actually required at the top level?
+Is on-set experience essential, or merely advantageous?
+Can someone rise mainly through comp? through CG? through production-side coordination?
+Which skills are universal, and which are path-dependent?
+What is over-romanticized in VFX training, and what is under-taught?
+
+This README is not trying to close those arguments.
+It is trying to make them discussable in a structured way.
+
+4. What this project is not doing yet
+
+This phase of the project intentionally does not do the following:
+
+no dependency design
+no prerequisite graph
+no curriculum order
+no lesson writing
+no exercises
+no scoring system
+no final evaluation framework
+no claim that the structure is complete
+
+Those come later, if at all.
+
+Right now the task is simpler:
+
+define the major phases of development clearly enough that later skill decomposition becomes possible.
+
+5. Core design stance
+
+The project takes the following position:
+
+5.1 Phase comes before dependency
+
+Before deciding what depends on what, we first need a clean view of what exists.
+
+Dependency mapping too early distorts the structure.
+It forces premature order onto a field that is partly parallel, partly recursive, and partly role-specific.
+
+5.2 Skill comes before curriculum
+
+A curriculum is a teaching decision.
+A skill map is a structural decision.
+
+This project is making the structural decision first.
+
+5.3 Responsibility matters as much as craft
+
+A weak map of VFX often reduces the field to software literacy.
+
+That is not enough.
+
+A higher-level VFX path includes:
+
+seeing correctly
+diagnosing correctly
+choosing correctly
+communicating correctly
+preventing expensive mistakes
+maintaining consistency under pressure
+
+That is why the map must eventually include not only craft, but responsibility layers.
+
+5.4 The structure must tolerate disagreement
+
+There will not be one universal path.
+
+The point is not to flatten all paths into one myth.
+The point is to create a map broad enough to hold competing views.
+
+6. Structural rule for this stage
+
+At this stage, the map uses only the following hierarchy:
+
+Phase → Skill → Module
+
+But in the current document, only the Phase layer is being defined.
+
+Skill and Module layers will be added later.
+
+No dependency model is included.
+No relation tags are included.
+No pedagogical sequence is included.
+
+## 6.5 Module-centered stance
+
+Although this stage still uses the working hierarchy of Phase → Skill → Module,
+the long-term center of the project is the Module layer.
+
+Phase and Skill are currently being used as decomposition and verification layers.
+They help surface missing modules, test structural coverage, and make debate possible.
+
+In the long run, the durable assets of the project are expected to be:
+
+- a Module Master
+- maps that relate modules to roles, phases, skills, and other views
+
+This means the current Phase and Skill structures are important,
+but they are not treated as the final primary ontology of the project.
+
+7. What a Phase means in this project
+
+A Phase is not a school semester.
+It is not a rank title.
+It is not a job posting category.
+
+A Phase is a large developmental layer that groups kinds of responsibility, awareness, and capability.
+
+A phase is useful if it helps answer:
+
+What kind of ability is being developed here?
+What kind of judgment begins to matter here?
+What kind of mistakes become visible here?
+What kind of responsibility becomes real here?
+
+The purpose of phases is not precision.
+The purpose of phases is structural clarity.
+
+8. Controversial working claim
+
+This project currently works from the following claim:
+
+The path toward top-level VFX supervision is not mainly a ladder of software mastery. It is a staged expansion of image judgment, technical judgment, production judgment, and responsibility.
+
+That claim may be partly wrong.
+But it is a strong enough claim to organize the map.
+
+If future discussion disproves it, the map should change.
+
+9. Current scope
+
+This project currently aims to define:
+
+a README that explains the stance
+a first Phase structure
+later, a Skill breakdown inside each Phase
+later, a Module breakdown inside each Skill
+
+This project does not yet aim to define:
+
+the one true VFX career path
+hiring standards
+ILM-only internal reality
+exact prerequisites between knowledge units
+final teaching materials
+10. Intended use
+
+This structure may later support:
+
+knowledge mapping
+education design
+self-assessment
+path comparison
+curriculum prototyping
+debate about what VFX education ignores
+
+But for now, it is simply a structured attempt to describe the field.
+
+11. Immediate next step
+
+The next step after this README is:
+
+define the first version of Phases clearly, without yet breaking them into skills or modules.
+
+Only after that should the project begin decomposition.
